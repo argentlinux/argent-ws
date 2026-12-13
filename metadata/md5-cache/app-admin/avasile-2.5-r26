@@ -11,5 +11,5 @@ LICENSE=GPL-2
 PROPERTIES=live
 RDEPEND=sys-fs/squashfs-tools sys-boot/grub:2 dev-libs/libisoburn sys-fs/mtools
 SLOT=0/2.4
-_eclasses_=git-r3	e6c2f983e006e805160436c75a0c1562	optfeature	58cc13bdc4e9a204077e1e7c9a1d7988
+_eclasses_=git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	optfeature	58cc13bdc4e9a204077e1e7c9a1d7988
 _md5_=553afcac4ebbfc072b9e2fc36f37ca73
