@@ -61,7 +61,7 @@ src_configure() {
 src_install() {
     meson_src_install
 
-    dosym "vaapigen-${PV}" "/usr/bin/vaapigen"
+    python_fix_shebang "${ED}"/usr/share/PackageKit/helpers/portage/portageBackend.py
 
     # Optional cleanup or reorganization for Gentoo style
     dodoc README.md AUTHORS NEWS
