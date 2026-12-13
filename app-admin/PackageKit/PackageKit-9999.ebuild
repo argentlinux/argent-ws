@@ -63,7 +63,7 @@ src_install() {
 
 	fperms +x usr/share/PackageKit/helpers/portage/portageBackend.py
 	#fperms +x ${D}/usr/share/PackageKit/helpers/portage/portageBackend.py
-	dosym "vaapigen-${PV}" "/usr/bin/vaapigen"
+	python_fix_shebang "${ED}"/usr/share/PackageKit/helpers/portage/portageBackend.py
 
 	dodoc README.md AUTHORS NEWS
 }
