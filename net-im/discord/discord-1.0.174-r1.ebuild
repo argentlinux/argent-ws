@@ -173,6 +173,10 @@ src_install() {
 	insopts -m0755
 	doins -r locales resources
 
+	# this thing is incredibly annoying. discord doesn't know how to start krisp
+	# without the mere existence of this directory.
+	keepdir "${DESTDIR}/resources/standalone_modules/discord_krisp/KMS/logs"
+
 	# Chrome-sandbox requires the setuid bit to be specifically set.
 	# see https://github.com/electron/electron/issues/17972
 	fowners root "${DESTDIR}/chrome-sandbox"
