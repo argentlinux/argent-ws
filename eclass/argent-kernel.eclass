@@ -354,7 +354,7 @@ else
 		dev-build/make
 		>=sys-kernel/genkernel-next-5"
 	DEPEND="
-		lvm? ( sys-fs/lvm2 sys-block/thin-provisioning-tools )
+		lvm? ( sys-fs/lvm2 )
 		btrfs? ( sys-fs/btrfs-progs )
 		dracut? ( sys-kernel/dracut )"
 	RDEPEND="
