@@ -209,7 +209,7 @@ CRATES="
 	zlib-rs@0.6.8
 "
 
-LLVM_COMPAT=( {20..22} )
+LLVM_COMPAT=( {20..23} )
 RUST_MIN_VER="1.90.0"
 
 inherit cargo llvm-r2
