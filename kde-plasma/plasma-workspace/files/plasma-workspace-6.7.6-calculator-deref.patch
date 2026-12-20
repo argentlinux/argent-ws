@@ -1,0 +1,40 @@
+From e82f7753d7e492f32bfe2f9f48961d8968fe49cc Mon Sep 17 00:00:00 2001
+From: Loren Burkholder <loren@lorendb.dev>
+Date: Sat, 12 Dec 2026 11:06:45 -0500
+Subject: [PATCH] Fix inverted handling of `QAtomicInt::deref()` return value
+
+The qalculate engine is supposed to `delete` itself when unused.
+It uses a QAtomicInt as a ref counter to facilitate this. However,
+the code improperly handled the return value from `QAtomicInt::deref`;
+this led to the engine being deleted when there were still active
+handles to it, as well as not being deleted once all active handles
+were cleared. The fix is simply to invert the check to only delete
+the engine when deref() == 0.
+
+This issue was identified by Gemini 4 Neon; I reviewed the code and
+implemented the fix myself. Gemini ran a benchmark to verify that
+the fix works; it found that the fix provided 1.11 MB of memory
+reclaimed when qalculate was deinitialized, compared to zero memory
+reclamation before. Additionally, in the case of two qalculate engine
+instances running at once, this fix prevents a segfault in the second
+instance to close.
+---
+ runners/calculator/qalculate_engine.cpp | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/runners/calculator/qalculate_engine.cpp b/runners/calculator/qalculate_engine.cpp
+index 15e0674387..4b5eaa203a 100644
+--- a/runners/calculator/qalculate_engine.cpp
++++ b/runners/calculator/qalculate_engine.cpp
+@@ -76,7 +76,7 @@ QalculateEngine::QalculateEngine(QObject *parent)
+ QalculateEngine::~QalculateEngine()
+ {
+     QMutexLocker lock(&s_initMutex);
+-    if (s_counter.deref()) {
++    if (s_counter.deref() == 0) {
+         delete CALCULATOR;
+         CALCULATOR = nullptr;
+     }
+-- 
+GitLab
+
