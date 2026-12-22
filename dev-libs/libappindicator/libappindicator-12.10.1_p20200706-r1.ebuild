@@ -15,7 +15,7 @@ S="${WORKDIR}"
 
 LICENSE="LGPL-2.1 LGPL-3"
 SLOT="2"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="amd64 ~x86"
 IUSE="test"
 
 RDEPEND="
