@@ -27,7 +27,6 @@ IUSE="keyring"
 # DEPEND="gnome-base/gconf:2"
 RDEPEND="
 	${DEPEND}
-	dev-libs/libpthread-stubs
 	x11-libs/libxcb
 	x11-libs/libXcomposite
 	x11-libs/libXcursor
@@ -80,6 +79,7 @@ RDEPEND="
 	media-gfx/graphite2
 	app-arch/bzip2
 "
+BDEPEND="app-arch/unzip"
 
 QA_PREBUILT="*"
 

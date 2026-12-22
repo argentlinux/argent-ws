@@ -10,7 +10,4 @@ KEYWORDS="amd64 ~arm arm64 ppc64 x86 ~amd64-linux ~x86-linux ~ppc-macos ~x64-mac
 RDEPEND="|| (
 		dev-java/openjdk-bin:8
 		dev-java/openjdk:8
-		dev-java/icedtea-bin:8
-		dev-java/icedtea:8
-		dev-java/zulu-jdk-bin:8
 )"

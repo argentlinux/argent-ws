@@ -9,7 +9,7 @@ DESCRIPTION="Argent config files"
 HOMEPAGE="https://argentlinux.io"
 #SRC_URI=""
 
-LICENSE=""
+LICENSE="GPL-2"
 SLOT="0"
 KEYWORDS="amd64 x86"
 IUSE="+dracut plymouth debug"
@@ -21,7 +21,7 @@ RDEPEND="
 	microcode? (
 		sys-firmware/intel-microcode )
 	debug? (
-		dev-util/strace )
+		dev-debug/strace )
 	plymouth? (
 		sys-boot/plymouth )
 	"
