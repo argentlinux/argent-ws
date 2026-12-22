@@ -9,7 +9,7 @@ pkgver="$(sed -n 's/^Version=//p' "$pkgdir/version" | head -n 1)"
 if [ ! -f "$stamp" ] || [ "$(cat "$stamp")" != "$pkgver" ]; then
 	echo "cncnet-yr: syncing client $pkgver into $userdir" >&2
 	mkdir -p "$userdir"
-	cp -R --reflink=auto "$pkgdir"/. "$userdir"/
+	cp -R --reflink=auto --remove-destination "$pkgdir"/. "$userdir"/
 	chmod -R u+rwX "$userdir"
 	printf '%s\n' "$pkgver" > "$stamp"
 fi
