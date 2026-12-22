@@ -3,5 +3,6 @@ DESCRIPTION=Argent Artwork Community
 EAPI=8
 HOMEPAGE=http://rogentos.ro
 KEYWORDS=amd64 x86
+LICENSE=GPL-2
 SLOT=0
-_md5_=292d3b6e09736fa8061c0ab15a0120fe
+_md5_=841bbb619a8848c8293e8850b3306cc8
