@@ -12,7 +12,7 @@ HOMEPAGE="http://www.rogentos.ro"
 EGIT_BRANCH="master"
 EGIT_REPO_URI="https://gitlab.com/argent/argent-theme-lxqt.git"
 
-LICENSE="GPLv3"
+LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="x86 amd64"
 IUSE=""

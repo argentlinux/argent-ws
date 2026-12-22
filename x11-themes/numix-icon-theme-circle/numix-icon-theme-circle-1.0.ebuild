@@ -10,7 +10,7 @@ DESCRIPTION="Numix Circle icon theme"
 HOMEPAGE="https://numixproject.org"
 SRC_URI="http://pkgwork.argentlinux.io/distfiles/${CATEGORY}/${PN}/"${PN}"-${PV}.tar.gz"
 
-LICENSE="GPL-3.0+"
+LICENSE="GPL-3+"
 SLOT="0"
 KEYWORDS="amd64 x86"
 

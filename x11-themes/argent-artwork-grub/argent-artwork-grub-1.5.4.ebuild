@@ -10,7 +10,7 @@ HOMEPAGE="http://argentlinux.io"
 EGIT_BRANCH="master"
 EGIT_REPO_URI="https://gitlab.com/argent/boot-core.git"
 
-LICENSE="CCPL-Attribution-ShareAlike-3.0"
+LICENSE="CC-BY-SA-3.0"
 SLOT="0"
 
 KEYWORDS="amd64 x86"

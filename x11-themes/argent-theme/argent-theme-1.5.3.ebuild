@@ -13,7 +13,7 @@ HOMEPAGE="https://argentlinux.io"
 EGIT_BRANCH="master"
 EGIT_REPO_URI="https://gitlab.com/argent/argent-theme.git"
 
-LICENSE="GPLv3"
+LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~arm x86 amd64"
 IUSE=""

@@ -8,7 +8,7 @@ DESCRIPTION="Offical Argent-Linux Core Artwork"
 HOMEPAGE="https://argentlinux.io"
 SRC_URI="http://pkgwork.argentlinux.io/distfiles/${CATEGORY}/${PN}/"${PN}"-${PV}.tar.xz"
 
-LICENSE="CCPL-Attribution-ShareAlike-3.0"
+LICENSE="CC-BY-SA-3.0"
 SLOT="0"
 KEYWORDS="~arm x86 amd64"
 IUSE="-branding"
