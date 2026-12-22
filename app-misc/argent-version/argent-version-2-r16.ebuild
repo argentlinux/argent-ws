@@ -1,7 +1,7 @@
 # Copyright 2004-2017 Gentoo Foundation
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI="7"
+EAPI="8"
 
 inherit multilib
 
@@ -42,7 +42,7 @@ src_install () {
 	doins "${T}"/argent-release
 	doins "${T}"/system-release
 
-	if user server ; then
+	if use server ; then
 		# reduce the risk of fork bombs
 		insinto /etc/security/limits.d
 		doins "${FILESDIR}/00-sabayon-anti-fork-bomb.conf"

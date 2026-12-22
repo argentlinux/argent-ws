@@ -1,7 +1,7 @@
 DEFINED_PHASES=install prepare
 DEPEND=app-text/asciidoc sys-fs/e2fsprogs !sys-fs/eudev[-kmod,modutils] selinux? ( sys-libs/libselinux )
 DESCRIPTION=Gentoo automatic kernel building scripts, reloaded
-EAPI=7
+EAPI=8
 HOMEPAGE=https://www.gentoo.org/
 INHERIT=bash-completion-r1
 IUSE=cryptsetup dmraid gpg iscsi mdadm plymouth selinux
@@ -11,4 +11,4 @@ RDEPEND=app-text/asciidoc sys-fs/e2fsprogs !sys-fs/eudev[-kmod,modutils] selinux
 SLOT=0
 SRC_URI=https://github.com/Sabayon/genkernel-next/archive/v70.tar.gz -> genkernel-next-70.tar.gz
 _eclasses_=bash-completion-r1	4386cfb12ede6cd8f0c1987d2e88da5f	shell-completion	42587a281b8b546975e45fad82edcb50	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
-_md5_=4973a2dc9e0e9772f5e6684c730d3933
+_md5_=a7191ce640caeb113142d03852a8c68c

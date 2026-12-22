@@ -2,7 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI="7"
+EAPI="8"
 
 inherit 
 
@@ -25,7 +25,8 @@ RDEPEND="x11-themes/gtk-engines-murrine
 S="${WORKDIR}/${MY_P}-${PV}"
 
 src_prepare() {
-	epatch -p1 "${FILESDIR}/dark.patch"
+	eapply "${FILESDIR}/dark.patch"
+	default
 }
 
 src_install() {

@@ -1,9 +1,9 @@
 DEFINED_PHASES=-
 DEPEND=firmware? ( sys-kernel/linux-firmware )
 DESCRIPTION=Virtual for Linux kernel sources
-EAPI=7
+EAPI=8
 IUSE=firmware
 KEYWORDS=amd64 x86
 RDEPEND=sys-kernel/argent-sources
 SLOT=0
-_md5_=5a17ca4c359aee180269b1c67ab2bf82
+_md5_=f85a96031e7685a91fa8d41bffbe8b49
